@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated": "2026-12-17T14:04:11.596Z",
+    "generated": "2026-12-18T13:45:32.736Z",
     "source": "MLSPIN",
     "currentYear": 2026,
     "priorYear": 2025,
-    "closed_records": 118297,
-    "active_records": 11780
+    "closed_records": 118485,
+    "active_records": 11660
   },
   "regional": {
     "ma": {
@@ -17,14 +17,14 @@
           "units": 38873
         },
         "2026": {
-          "price": 868148,
+          "price": 868232,
           "sqft": 398,
           "dom": 39,
-          "units": 37869
+          "units": 37841
         },
-        "supply": 1.98,
-        "active": 6262,
-        "trailing12": 37869
+        "supply": 1.97,
+        "active": 6197,
+        "trailing12": 37841
       },
       "condo": {
         "2025": {
@@ -34,14 +34,14 @@
           "units": 16736
         },
         "2026": {
-          "price": 738497,
-          "sqft": 550,
+          "price": 737635,
+          "sqft": 549,
           "dom": 46,
-          "units": 16298
+          "units": 16302
         },
-        "supply": 2.89,
-        "active": 3919,
-        "trailing12": 16298
+        "supply": 2.86,
+        "active": 3883,
+        "trailing12": 16302
       },
       "mf": {
         "2025": {
@@ -51,14 +51,14 @@
           "units": 5513
         },
         "2026": {
-          "price": 900778,
+          "price": 900381,
           "sqft": 392,
           "dom": 41,
-          "units": 5349
+          "units": 5346
         },
-        "supply": 3.59,
-        "active": 1599,
-        "trailing12": 5349
+        "supply": 3.55,
+        "active": 1580,
+        "trailing12": 5346
       }
     },
     "boston": {
@@ -70,14 +70,14 @@
           "units": 813
         },
         "2026": {
-          "price": 1286321,
+          "price": 1286467,
           "sqft": 587,
           "dom": 39,
-          "units": 793
+          "units": 794
         },
         "supply": 2.3,
         "active": 152,
-        "trailing12": 793
+        "trailing12": 794
       },
       "condo": {
         "2025": {
@@ -87,14 +87,14 @@
           "units": 3475
         },
         "2026": {
-          "price": 1181577,
-          "sqft": 937,
+          "price": 1179308,
+          "sqft": 936,
           "dom": 51,
-          "units": 3326
+          "units": 3329
         },
-        "supply": 3.93,
-        "active": 1088,
-        "trailing12": 3326
+        "supply": 3.88,
+        "active": 1076,
+        "trailing12": 3329
       },
       "mf": {
         "2025": {
@@ -104,14 +104,14 @@
           "units": 595
         },
         "2026": {
-          "price": 1418131,
+          "price": 1417328,
           "sqft": 409,
           "dom": 50,
-          "units": 564
+          "units": 563
         },
-        "supply": 5.34,
-        "active": 251,
-        "trailing12": 564
+        "supply": 5.16,
+        "active": 242,
+        "trailing12": 563
       }
     },
     "essex": {
@@ -123,14 +123,14 @@
           "units": 4369
         },
         "2026": {
-          "price": 914583,
+          "price": 914988,
           "sqft": 422,
           "dom": 35,
-          "units": 4226
+          "units": 4219
         },
-        "supply": 1.67,
-        "active": 589,
-        "trailing12": 4226
+        "supply": 1.64,
+        "active": 578,
+        "trailing12": 4219
       },
       "condo": {
         "2025": {
@@ -140,14 +140,14 @@
           "units": 1926
         },
         "2026": {
-          "price": 563858,
+          "price": 563760,
           "sqft": 416,
           "dom": 43,
-          "units": 1983
+          "units": 1979
         },
-        "supply": 2.21,
-        "active": 366,
-        "trailing12": 1983
+        "supply": 2.19,
+        "active": 361,
+        "trailing12": 1979
       },
       "mf": {
         "2025": {
@@ -157,13 +157,13 @@
           "units": 573
         },
         "2026": {
-          "price": 910842,
+          "price": 911247,
           "sqft": 313,
           "dom": 34,
           "units": 629
         },
-        "supply": 2.17,
-        "active": 114,
+        "supply": 2.21,
+        "active": 116,
         "trailing12": 629
       }
     },
@@ -181,8 +181,8 @@
           "dom": 38,
           "units": 126
         },
-        "supply": 2.86,
-        "active": 30,
+        "supply": 2.95,
+        "active": 31,
         "trailing12": 126
       },
       "condo": {
@@ -313,7 +313,7 @@
       "sqft": 461,
       "dom": 36,
       "units": 452,
-      "activeListings": 89
+      "activeListings": 90
     }
   },
   "beyond": {
@@ -340,10 +340,10 @@
           "units": 98
         },
         "2026": {
-          "price": 790920,
-          "sqft": 362,
+          "price": 793932,
+          "sqft": 363,
           "dom": 30,
-          "units": 76
+          "units": 75
         }
       },
       "Groveland": {
@@ -376,11 +376,11 @@
       }
     },
     "summary": {
-      "price": 870502,
+      "price": 871589,
       "sqft": 405,
       "dom": 36,
-      "units": 282,
-      "activeListings": 41
+      "units": 281,
+      "activeListings": 40
     }
   },
   "neighborhoods": {
@@ -562,25 +562,25 @@
     "medianIncome": 104800,
     "markets": {
       "ma": {
-        "price": 868148,
-        "down": 173630,
+        "price": 868232,
+        "down": 173646,
         "monthly": 4390,
-        "monthlyAll": 5547,
-        "income": 237744
+        "monthlyAll": 5548,
+        "income": 237767
       },
       "boston": {
-        "price": 1286321,
-        "down": 257264,
-        "monthly": 6504,
-        "monthlyAll": 8219,
-        "income": 352261
+        "price": 1286467,
+        "down": 257293,
+        "monthly": 6505,
+        "monthlyAll": 8220,
+        "income": 352301
       },
       "essex": {
-        "price": 914583,
-        "down": 182917,
-        "monthly": 4625,
-        "monthlyAll": 5844,
-        "income": 250460
+        "price": 914988,
+        "down": 182998,
+        "monthly": 4627,
+        "monthlyAll": 5847,
+        "income": 250571
       },
       "nbpt": {
         "price": 1353160,
@@ -593,7 +593,7 @@
   },
   "marketShare": {
     "window": "12 months trailing",
-    "generated": "2026-12-17T14:04:11.596Z",
+    "generated": "2026-12-18T13:45:32.736Z",
     "coreTowns": [
       "Newburyport",
       "West Newbury",
@@ -1873,8 +1873,8 @@
         ]
       },
       "greaterNewburyport": {
-        "totalSides": 750,
-        "totalVolume": 640595286.31,
+        "totalSides": 751,
+        "totalVolume": 640780186.31,
         "officeCount": 174,
         "bySides": [
           {
@@ -1885,7 +1885,7 @@
             "sides": 101,
             "volume": 100410500,
             "isBentleys": true,
-            "sidesPct": 13.47,
+            "sidesPct": 13.45,
             "volumePct": 15.67
           },
           {
@@ -1896,7 +1896,7 @@
             "sides": 55,
             "volume": 67974299,
             "isBentleys": false,
-            "sidesPct": 7.33,
+            "sidesPct": 7.32,
             "volumePct": 10.61
           },
           {
@@ -1907,8 +1907,8 @@
             "sides": 54,
             "volume": 51738999,
             "isBentleys": false,
-            "sidesPct": 7.2,
-            "volumePct": 8.08
+            "sidesPct": 7.19,
+            "volumePct": 8.07
           },
           {
             "officeId": "AN6420",
@@ -1918,7 +1918,7 @@
             "sides": 50,
             "volume": 52014552,
             "isBentleys": false,
-            "sidesPct": 6.67,
+            "sidesPct": 6.66,
             "volumePct": 8.12
           },
           {
@@ -1929,7 +1929,7 @@
             "sides": 41,
             "volume": 31394850,
             "isBentleys": false,
-            "sidesPct": 5.47,
+            "sidesPct": 5.46,
             "volumePct": 4.9
           },
           {
@@ -1937,11 +1937,11 @@
             "officeName": "Lamacchia Realty, Inc.",
             "officeCity": "Amesbury",
             "displayName": "Lamacchia Realty, Inc. — Amesbury",
-            "sides": 22,
-            "volume": 14908499,
+            "sides": 23,
+            "volume": 15223399,
             "isBentleys": false,
-            "sidesPct": 2.93,
-            "volumePct": 2.33
+            "sidesPct": 3.06,
+            "volumePct": 2.38
           },
           {
             "officeId": "AN4850",
@@ -1973,7 +1973,7 @@
             "sides": 17,
             "volume": 16250000,
             "isBentleys": false,
-            "sidesPct": 2.27,
+            "sidesPct": 2.26,
             "volumePct": 2.54
           },
           {
@@ -2006,7 +2006,7 @@
             "sides": 11,
             "volume": 7519100,
             "isBentleys": false,
-            "sidesPct": 1.47,
+            "sidesPct": 1.46,
             "volumePct": 1.17
           },
           {
@@ -2017,7 +2017,7 @@
             "sides": 11,
             "volume": 9036500,
             "isBentleys": false,
-            "sidesPct": 1.47,
+            "sidesPct": 1.46,
             "volumePct": 1.41
           },
           {
@@ -2340,6 +2340,17 @@
             "volumePct": 0.49
           },
           {
+            "officeId": "AN5825",
+            "officeName": "Lamacchia Realty, Inc.",
+            "officeCity": "Chelmsford",
+            "displayName": "Lamacchia Realty, Inc. — Chelmsford",
+            "sides": 3,
+            "volume": 2065000,
+            "isBentleys": false,
+            "sidesPct": 0.4,
+            "volumePct": 0.32
+          },
+          {
             "officeId": "AN9500",
             "officeName": "Northeast Properties Real Estate LLC",
             "officeCity": "Grafton",
@@ -2349,17 +2360,6 @@
             "isBentleys": false,
             "sidesPct": 0.27,
             "volumePct": 0.08
-          },
-          {
-            "officeId": "AN6215",
-            "officeName": "Coldwell Banker Realty - Leominster",
-            "officeCity": "Leominster",
-            "displayName": "Coldwell Banker Realty - Leominster — Leominster",
-            "sides": 2,
-            "volume": 2260000,
-            "isBentleys": false,
-            "sidesPct": 0.27,
-            "volumePct": 0.35
           },
           {
             "officeId": "BB5522",
@@ -2560,17 +2560,6 @@
             "volumePct": 0.18
           },
           {
-            "officeId": "AN5825",
-            "officeName": "Lamacchia Realty, Inc.",
-            "officeCity": "Chelmsford",
-            "displayName": "Lamacchia Realty, Inc. — Chelmsford",
-            "sides": 2,
-            "volume": 1935000,
-            "isBentleys": false,
-            "sidesPct": 0.27,
-            "volumePct": 0.3
-          },
-          {
             "officeId": "NH0061",
             "officeName": "The Gove Group Real Estate",
             "officeCity": "Stratham",
@@ -2734,6 +2723,17 @@
             "isBentleys": false,
             "sidesPct": 0.13,
             "volumePct": 0.18
+          },
+          {
+            "officeId": "AN6215",
+            "officeName": "Coldwell Banker Realty - Leominster",
+            "officeCity": "Leominster",
+            "displayName": "Coldwell Banker Realty - Leominster — Leominster",
+            "sides": 1,
+            "volume": 2000000,
+            "isBentleys": false,
+            "sidesPct": 0.13,
+            "volumePct": 0.31
           },
           {
             "officeId": "AN7938",
@@ -3801,7 +3801,7 @@
             "sides": 101,
             "volume": 100410500,
             "isBentleys": true,
-            "sidesPct": 13.47,
+            "sidesPct": 13.45,
             "volumePct": 15.67
           },
           {
@@ -3812,7 +3812,7 @@
             "sides": 55,
             "volume": 67974299,
             "isBentleys": false,
-            "sidesPct": 7.33,
+            "sidesPct": 7.32,
             "volumePct": 10.61
           },
           {
@@ -3823,7 +3823,7 @@
             "sides": 50,
             "volume": 52014552,
             "isBentleys": false,
-            "sidesPct": 6.67,
+            "sidesPct": 6.66,
             "volumePct": 8.12
           },
           {
@@ -3834,8 +3834,8 @@
             "sides": 54,
             "volume": 51738999,
             "isBentleys": false,
-            "sidesPct": 7.2,
-            "volumePct": 8.08
+            "sidesPct": 7.19,
+            "volumePct": 8.07
           },
           {
             "officeId": "AN8750",
@@ -3845,7 +3845,7 @@
             "sides": 41,
             "volume": 31394850,
             "isBentleys": false,
-            "sidesPct": 5.47,
+            "sidesPct": 5.46,
             "volumePct": 4.9
           },
           {
@@ -3867,7 +3867,7 @@
             "sides": 17,
             "volume": 16250000,
             "isBentleys": false,
-            "sidesPct": 2.27,
+            "sidesPct": 2.26,
             "volumePct": 2.54
           },
           {
@@ -3875,11 +3875,11 @@
             "officeName": "Lamacchia Realty, Inc.",
             "officeCity": "Amesbury",
             "displayName": "Lamacchia Realty, Inc. — Amesbury",
-            "sides": 22,
-            "volume": 14908499,
+            "sides": 23,
+            "volume": 15223399,
             "isBentleys": false,
-            "sidesPct": 2.93,
-            "volumePct": 2.33
+            "sidesPct": 3.06,
+            "volumePct": 2.38
           },
           {
             "officeId": "AN6958",
@@ -3922,7 +3922,7 @@
             "sides": 11,
             "volume": 9036500,
             "isBentleys": false,
-            "sidesPct": 1.47,
+            "sidesPct": 1.46,
             "volumePct": 1.41
           },
           {
@@ -3955,7 +3955,7 @@
             "sides": 11,
             "volume": 7519100,
             "isBentleys": false,
-            "sidesPct": 1.47,
+            "sidesPct": 1.46,
             "volumePct": 1.17
           },
           {
@@ -4267,17 +4267,6 @@
             "volumePct": 0.37
           },
           {
-            "officeId": "AN6215",
-            "officeName": "Coldwell Banker Realty - Leominster",
-            "officeCity": "Leominster",
-            "displayName": "Coldwell Banker Realty - Leominster — Leominster",
-            "sides": 2,
-            "volume": 2260000,
-            "isBentleys": false,
-            "sidesPct": 0.27,
-            "volumePct": 0.35
-          },
-          {
             "officeId": "AN8932",
             "officeName": "Portside Real Estate Group",
             "officeCity": "Amesbury",
@@ -4304,11 +4293,22 @@
             "officeName": "Lamacchia Realty, Inc.",
             "officeCity": "Chelmsford",
             "displayName": "Lamacchia Realty, Inc. — Chelmsford",
-            "sides": 2,
-            "volume": 1935000,
+            "sides": 3,
+            "volume": 2065000,
             "isBentleys": false,
-            "sidesPct": 0.27,
-            "volumePct": 0.3
+            "sidesPct": 0.4,
+            "volumePct": 0.32
+          },
+          {
+            "officeId": "AN6215",
+            "officeName": "Coldwell Banker Realty - Leominster",
+            "officeCity": "Leominster",
+            "displayName": "Coldwell Banker Realty - Leominster — Leominster",
+            "sides": 1,
+            "volume": 2000000,
+            "isBentleys": false,
+            "sidesPct": 0.13,
+            "volumePct": 0.31
           },
           {
             "officeId": "AC2087",
@@ -5710,8 +5710,8 @@
         ]
       },
       "beyond": {
-        "totalSides": 369,
-        "totalVolume": 302394701.77,
+        "totalSides": 368,
+        "totalVolume": 301829701.77,
         "officeCount": 132,
         "bySides": [
           {
@@ -5722,19 +5722,19 @@
             "sides": 23,
             "volume": 17871000,
             "isBentleys": false,
-            "sidesPct": 6.23,
-            "volumePct": 5.91
+            "sidesPct": 6.25,
+            "volumePct": 5.92
           },
           {
             "officeId": "AN6886",
             "officeName": "Keller Williams Realty Evolution",
             "officeCity": "Topsfield",
             "displayName": "Keller Williams Realty Evolution — Topsfield",
-            "sides": 19,
-            "volume": 15518300,
+            "sides": 18,
+            "volume": 14953300,
             "isBentleys": false,
-            "sidesPct": 5.15,
-            "volumePct": 5.13
+            "sidesPct": 4.89,
+            "volumePct": 4.95
           },
           {
             "officeId": "AN6818",
@@ -5744,8 +5744,8 @@
             "sides": 13,
             "volume": 17695000,
             "isBentleys": false,
-            "sidesPct": 3.52,
-            "volumePct": 5.85
+            "sidesPct": 3.53,
+            "volumePct": 5.86
           },
           {
             "officeId": "AC0342",
@@ -5755,8 +5755,8 @@
             "sides": 13,
             "volume": 10621000,
             "isBentleys": false,
-            "sidesPct": 3.52,
-            "volumePct": 3.51
+            "sidesPct": 3.53,
+            "volumePct": 3.52
           },
           {
             "officeId": "AN7944",
@@ -5766,8 +5766,8 @@
             "sides": 13,
             "volume": 9765500,
             "isBentleys": false,
-            "sidesPct": 3.52,
-            "volumePct": 3.23
+            "sidesPct": 3.53,
+            "volumePct": 3.24
           },
           {
             "officeId": "AN6212",
@@ -5777,7 +5777,7 @@
             "sides": 12,
             "volume": 8767776.77,
             "isBentleys": false,
-            "sidesPct": 3.25,
+            "sidesPct": 3.26,
             "volumePct": 2.9
           },
           {
@@ -5788,7 +5788,7 @@
             "sides": 11,
             "volume": 10872300,
             "isBentleys": false,
-            "sidesPct": 2.98,
+            "sidesPct": 2.99,
             "volumePct": 3.6
           },
           {
@@ -5799,7 +5799,7 @@
             "sides": 10,
             "volume": 8244500,
             "isBentleys": false,
-            "sidesPct": 2.71,
+            "sidesPct": 2.72,
             "volumePct": 2.73
           },
           {
@@ -5810,7 +5810,7 @@
             "sides": 9,
             "volume": 7195750,
             "isBentleys": false,
-            "sidesPct": 2.44,
+            "sidesPct": 2.45,
             "volumePct": 2.38
           },
           {
@@ -5866,7 +5866,7 @@
             "volume": 6841000,
             "isBentleys": false,
             "sidesPct": 1.9,
-            "volumePct": 2.26
+            "volumePct": 2.27
           },
           {
             "officeId": "C95243",
@@ -5877,7 +5877,7 @@
             "volume": 4725500,
             "isBentleys": false,
             "sidesPct": 1.63,
-            "volumePct": 1.56
+            "volumePct": 1.57
           },
           {
             "officeId": "AN3418",
@@ -5899,7 +5899,7 @@
             "volume": 6930000,
             "isBentleys": false,
             "sidesPct": 1.63,
-            "volumePct": 2.29
+            "volumePct": 2.3
           },
           {
             "officeId": "AN8447",
@@ -5910,7 +5910,7 @@
             "volume": 3973000,
             "isBentleys": false,
             "sidesPct": 1.36,
-            "volumePct": 1.31
+            "volumePct": 1.32
           },
           {
             "officeId": "AN6220",
@@ -5931,7 +5931,7 @@
             "sides": 4,
             "volume": 3408000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.13
           },
           {
@@ -5942,8 +5942,8 @@
             "sides": 4,
             "volume": 2914000,
             "isBentleys": false,
-            "sidesPct": 1.08,
-            "volumePct": 0.96
+            "sidesPct": 1.09,
+            "volumePct": 0.97
           },
           {
             "officeId": "AN6133",
@@ -5953,7 +5953,7 @@
             "sides": 4,
             "volume": 2978900,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.99
           },
           {
@@ -5964,7 +5964,7 @@
             "sides": 4,
             "volume": 5627000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.86
           },
           {
@@ -5975,7 +5975,7 @@
             "sides": 4,
             "volume": 2579000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.85
           },
           {
@@ -5986,7 +5986,7 @@
             "sides": 4,
             "volume": 3087500,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.02
           },
           {
@@ -5997,8 +5997,8 @@
             "sides": 4,
             "volume": 2433541,
             "isBentleys": false,
-            "sidesPct": 1.08,
-            "volumePct": 0.8
+            "sidesPct": 1.09,
+            "volumePct": 0.81
           },
           {
             "officeId": "AN6724",
@@ -6008,8 +6008,8 @@
             "sides": 4,
             "volume": 4754900,
             "isBentleys": false,
-            "sidesPct": 1.08,
-            "volumePct": 1.57
+            "sidesPct": 1.09,
+            "volumePct": 1.58
           },
           {
             "officeId": "AN8750",
@@ -6019,7 +6019,7 @@
             "sides": 4,
             "volume": 2580000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.85
           },
           {
@@ -6030,7 +6030,7 @@
             "sides": 4,
             "volume": 3527000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.17
           },
           {
@@ -6041,7 +6041,7 @@
             "sides": 4,
             "volume": 2638900,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.87
           },
           {
@@ -6052,8 +6052,8 @@
             "sides": 3,
             "volume": 5605000,
             "isBentleys": false,
-            "sidesPct": 0.81,
-            "volumePct": 1.85
+            "sidesPct": 0.82,
+            "volumePct": 1.86
           },
           {
             "officeId": "AN6884",
@@ -6063,7 +6063,7 @@
             "sides": 3,
             "volume": 2607500,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.86
           },
           {
@@ -6074,8 +6074,8 @@
             "sides": 3,
             "volume": 3369000,
             "isBentleys": false,
-            "sidesPct": 0.81,
-            "volumePct": 1.11
+            "sidesPct": 0.82,
+            "volumePct": 1.12
           },
           {
             "officeId": "AN6507",
@@ -6085,7 +6085,7 @@
             "sides": 3,
             "volume": 2498400,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.83
           },
           {
@@ -6096,7 +6096,7 @@
             "sides": 3,
             "volume": 1629900,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.54
           },
           {
@@ -6107,7 +6107,7 @@
             "sides": 3,
             "volume": 1775000,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.59
           },
           {
@@ -6118,7 +6118,7 @@
             "sides": 3,
             "volume": 941000,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.31
           },
           {
@@ -6350,7 +6350,7 @@
             "volume": 1253500,
             "isBentleys": false,
             "sidesPct": 0.54,
-            "volumePct": 0.41
+            "volumePct": 0.42
           },
           {
             "officeId": "C91600",
@@ -6966,7 +6966,7 @@
             "volume": 710000,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.23
+            "volumePct": 0.24
           },
           {
             "officeId": "AN1051",
@@ -7054,7 +7054,7 @@
             "volume": 710000,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.23
+            "volumePct": 0.24
           },
           {
             "officeId": "AN6165",
@@ -7112,17 +7112,6 @@
             "volumePct": 0.05
           },
           {
-            "officeId": "NB1265",
-            "officeName": "Cheever Associates",
-            "officeCity": "Topsfield",
-            "displayName": "Cheever Associates — Topsfield",
-            "sides": 1,
-            "volume": 251725,
-            "isBentleys": false,
-            "sidesPct": 0.27,
-            "volumePct": 0.08
-          },
-          {
             "officeId": "AN7828",
             "officeName": "Berkshire Hathaway HomeServices Verani Realty Methuen",
             "officeCity": "Methuen",
@@ -7165,6 +7154,17 @@
             "isBentleys": false,
             "sidesPct": 0.27,
             "volumePct": 0.18
+          },
+          {
+            "officeId": "NB1265",
+            "officeName": "Cheever Associates",
+            "officeCity": "Topsfield",
+            "displayName": "Cheever Associates — Topsfield",
+            "sides": 1,
+            "volume": 251725,
+            "isBentleys": false,
+            "sidesPct": 0.27,
+            "volumePct": 0.08
           }
         ],
         "byVolume": [
@@ -7176,8 +7176,8 @@
             "sides": 23,
             "volume": 17871000,
             "isBentleys": false,
-            "sidesPct": 6.23,
-            "volumePct": 5.91
+            "sidesPct": 6.25,
+            "volumePct": 5.92
           },
           {
             "officeId": "AN6818",
@@ -7187,19 +7187,19 @@
             "sides": 13,
             "volume": 17695000,
             "isBentleys": false,
-            "sidesPct": 3.52,
-            "volumePct": 5.85
+            "sidesPct": 3.53,
+            "volumePct": 5.86
           },
           {
             "officeId": "AN6886",
             "officeName": "Keller Williams Realty Evolution",
             "officeCity": "Topsfield",
             "displayName": "Keller Williams Realty Evolution — Topsfield",
-            "sides": 19,
-            "volume": 15518300,
+            "sides": 18,
+            "volume": 14953300,
             "isBentleys": false,
-            "sidesPct": 5.15,
-            "volumePct": 5.13
+            "sidesPct": 4.89,
+            "volumePct": 4.95
           },
           {
             "officeId": "AC1087",
@@ -7209,7 +7209,7 @@
             "sides": 11,
             "volume": 10872300,
             "isBentleys": false,
-            "sidesPct": 2.98,
+            "sidesPct": 2.99,
             "volumePct": 3.6
           },
           {
@@ -7220,8 +7220,8 @@
             "sides": 13,
             "volume": 10621000,
             "isBentleys": false,
-            "sidesPct": 3.52,
-            "volumePct": 3.51
+            "sidesPct": 3.53,
+            "volumePct": 3.52
           },
           {
             "officeId": "AN7944",
@@ -7231,8 +7231,8 @@
             "sides": 13,
             "volume": 9765500,
             "isBentleys": false,
-            "sidesPct": 3.52,
-            "volumePct": 3.23
+            "sidesPct": 3.53,
+            "volumePct": 3.24
           },
           {
             "officeId": "AN6212",
@@ -7242,7 +7242,7 @@
             "sides": 12,
             "volume": 8767776.77,
             "isBentleys": false,
-            "sidesPct": 3.25,
+            "sidesPct": 3.26,
             "volumePct": 2.9
           },
           {
@@ -7253,7 +7253,7 @@
             "sides": 10,
             "volume": 8244500,
             "isBentleys": false,
-            "sidesPct": 2.71,
+            "sidesPct": 2.72,
             "volumePct": 2.73
           },
           {
@@ -7264,7 +7264,7 @@
             "sides": 9,
             "volume": 7195750,
             "isBentleys": false,
-            "sidesPct": 2.44,
+            "sidesPct": 2.45,
             "volumePct": 2.38
           },
           {
@@ -7276,7 +7276,7 @@
             "volume": 6930000,
             "isBentleys": false,
             "sidesPct": 1.63,
-            "volumePct": 2.29
+            "volumePct": 2.3
           },
           {
             "officeId": "AN2691",
@@ -7287,7 +7287,7 @@
             "volume": 6841000,
             "isBentleys": false,
             "sidesPct": 1.9,
-            "volumePct": 2.26
+            "volumePct": 2.27
           },
           {
             "officeId": "AC2087",
@@ -7341,7 +7341,7 @@
             "sides": 4,
             "volume": 5627000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.86
           },
           {
@@ -7352,8 +7352,8 @@
             "sides": 3,
             "volume": 5605000,
             "isBentleys": false,
-            "sidesPct": 0.81,
-            "volumePct": 1.85
+            "sidesPct": 0.82,
+            "volumePct": 1.86
           },
           {
             "officeId": "AN3418",
@@ -7374,8 +7374,8 @@
             "sides": 4,
             "volume": 4754900,
             "isBentleys": false,
-            "sidesPct": 1.08,
-            "volumePct": 1.57
+            "sidesPct": 1.09,
+            "volumePct": 1.58
           },
           {
             "officeId": "C95243",
@@ -7386,7 +7386,7 @@
             "volume": 4725500,
             "isBentleys": false,
             "sidesPct": 1.63,
-            "volumePct": 1.56
+            "volumePct": 1.57
           },
           {
             "officeId": "AN6220",
@@ -7408,7 +7408,7 @@
             "volume": 3973000,
             "isBentleys": false,
             "sidesPct": 1.36,
-            "volumePct": 1.31
+            "volumePct": 1.32
           },
           {
             "officeId": "AN6958",
@@ -7418,7 +7418,7 @@
             "sides": 4,
             "volume": 3527000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.17
           },
           {
@@ -7429,7 +7429,7 @@
             "sides": 4,
             "volume": 3408000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.13
           },
           {
@@ -7440,8 +7440,8 @@
             "sides": 3,
             "volume": 3369000,
             "isBentleys": false,
-            "sidesPct": 0.81,
-            "volumePct": 1.11
+            "sidesPct": 0.82,
+            "volumePct": 1.12
           },
           {
             "officeId": "NB3534",
@@ -7451,7 +7451,7 @@
             "sides": 4,
             "volume": 3087500,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.02
           },
           {
@@ -7462,7 +7462,7 @@
             "sides": 4,
             "volume": 2978900,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.99
           },
           {
@@ -7473,8 +7473,8 @@
             "sides": 4,
             "volume": 2914000,
             "isBentleys": false,
-            "sidesPct": 1.08,
-            "volumePct": 0.96
+            "sidesPct": 1.09,
+            "volumePct": 0.97
           },
           {
             "officeId": "AN4733",
@@ -7495,7 +7495,7 @@
             "sides": 4,
             "volume": 2638900,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.87
           },
           {
@@ -7506,7 +7506,7 @@
             "sides": 3,
             "volume": 2607500,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.86
           },
           {
@@ -7517,7 +7517,7 @@
             "sides": 4,
             "volume": 2580000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.85
           },
           {
@@ -7528,7 +7528,7 @@
             "sides": 4,
             "volume": 2579000,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.85
           },
           {
@@ -7550,7 +7550,7 @@
             "sides": 3,
             "volume": 2498400,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.83
           },
           {
@@ -7561,8 +7561,8 @@
             "sides": 4,
             "volume": 2433541,
             "isBentleys": false,
-            "sidesPct": 1.08,
-            "volumePct": 0.8
+            "sidesPct": 1.09,
+            "volumePct": 0.81
           },
           {
             "officeId": "AN8636",
@@ -7616,7 +7616,7 @@
             "sides": 3,
             "volume": 1775000,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.59
           },
           {
@@ -7638,7 +7638,7 @@
             "sides": 3,
             "volume": 1629900,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.54
           },
           {
@@ -7771,7 +7771,7 @@
             "volume": 1253500,
             "isBentleys": false,
             "sidesPct": 0.54,
-            "volumePct": 0.41
+            "volumePct": 0.42
           },
           {
             "officeId": "AN6521",
@@ -7891,7 +7891,7 @@
             "sides": 3,
             "volume": 941000,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.31
           },
           {
@@ -8200,7 +8200,7 @@
             "volume": 710000,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.23
+            "volumePct": 0.24
           },
           {
             "officeId": "AN8563",
@@ -8211,7 +8211,7 @@
             "volume": 710000,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.23
+            "volumePct": 0.24
           },
           {
             "officeId": "AN4219",
@@ -8624,7 +8624,7 @@
       },
       "territory": {
         "totalSides": 1119,
-        "totalVolume": 942989988.0799999,
+        "totalVolume": 942609888.0799999,
         "officeCount": 232,
         "bySides": [
           {
@@ -8658,7 +8658,7 @@
             "volume": 77739799,
             "isBentleys": false,
             "sidesPct": 6.08,
-            "volumePct": 8.24
+            "volumePct": 8.25
           },
           {
             "officeId": "AN6420",
@@ -8716,17 +8716,6 @@
             "volumePct": 1.85
           },
           {
-            "officeId": "AN6886",
-            "officeName": "Keller Williams Realty Evolution",
-            "officeCity": "Topsfield",
-            "displayName": "Keller Williams Realty Evolution — Topsfield",
-            "sides": 24,
-            "volume": 19173300,
-            "isBentleys": false,
-            "sidesPct": 2.14,
-            "volumePct": 2.03
-          },
-          {
             "officeId": "AN4850",
             "officeName": "William Raveis Real Estate",
             "officeCity": "Newburyport",
@@ -8742,11 +8731,22 @@
             "officeName": "Lamacchia Realty, Inc.",
             "officeCity": "Amesbury",
             "displayName": "Lamacchia Realty, Inc. — Amesbury",
-            "sides": 22,
-            "volume": 14908499,
+            "sides": 23,
+            "volume": 15223399,
             "isBentleys": false,
-            "sidesPct": 1.97,
-            "volumePct": 1.58
+            "sidesPct": 2.06,
+            "volumePct": 1.62
+          },
+          {
+            "officeId": "AN6886",
+            "officeName": "Keller Williams Realty Evolution",
+            "officeCity": "Topsfield",
+            "displayName": "Keller Williams Realty Evolution — Topsfield",
+            "sides": 23,
+            "volume": 18608300,
+            "isBentleys": false,
+            "sidesPct": 2.06,
+            "volumePct": 1.97
           },
           {
             "officeId": "AN7000",
@@ -8944,7 +8944,7 @@
             "volume": 5609500,
             "isBentleys": false,
             "sidesPct": 0.71,
-            "volumePct": 0.59
+            "volumePct": 0.6
           },
           {
             "officeId": "AN6144",
@@ -9211,6 +9211,17 @@
             "volumePct": 0.42
           },
           {
+            "officeId": "AN5825",
+            "officeName": "Lamacchia Realty, Inc.",
+            "officeCity": "Chelmsford",
+            "displayName": "Lamacchia Realty, Inc. — Chelmsford",
+            "sides": 4,
+            "volume": 2830000,
+            "isBentleys": false,
+            "sidesPct": 0.36,
+            "volumePct": 0.3
+          },
+          {
             "officeId": "AN6884",
             "officeName": "Lyv Realty",
             "officeCity": "Wakefield",
@@ -9332,17 +9343,6 @@
             "volumePct": 0.29
           },
           {
-            "officeId": "AN5825",
-            "officeName": "Lamacchia Realty, Inc.",
-            "officeCity": "Chelmsford",
-            "displayName": "Lamacchia Realty, Inc. — Chelmsford",
-            "sides": 3,
-            "volume": 2700000,
-            "isBentleys": false,
-            "sidesPct": 0.27,
-            "volumePct": 0.29
-          },
-          {
             "officeId": "AN8815",
             "officeName": "RE/MAX 360",
             "officeCity": "Peabody",
@@ -9417,7 +9417,7 @@
             "volume": 2498400,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.26
+            "volumePct": 0.27
           },
           {
             "officeId": "AN4634",
@@ -9486,17 +9486,6 @@
             "volumePct": 0.18
           },
           {
-            "officeId": "AN6215",
-            "officeName": "Coldwell Banker Realty - Leominster",
-            "officeCity": "Leominster",
-            "displayName": "Coldwell Banker Realty - Leominster — Leominster",
-            "sides": 2,
-            "volume": 2260000,
-            "isBentleys": false,
-            "sidesPct": 0.18,
-            "volumePct": 0.24
-          },
-          {
             "officeId": "BB5522",
             "officeName": "Keller Williams Realty Boston-Metro | Back Bay",
             "officeCity": "Boston",
@@ -9549,7 +9538,7 @@
             "volume": 1650000,
             "isBentleys": false,
             "sidesPct": 0.18,
-            "volumePct": 0.17
+            "volumePct": 0.18
           },
           {
             "officeId": "AN7338",
@@ -9970,6 +9959,17 @@
             "volumePct": 0.13
           },
           {
+            "officeId": "AN6215",
+            "officeName": "Coldwell Banker Realty - Leominster",
+            "officeCity": "Leominster",
+            "displayName": "Coldwell Banker Realty - Leominster — Leominster",
+            "sides": 1,
+            "volume": 2000000,
+            "isBentleys": false,
+            "sidesPct": 0.09,
+            "volumePct": 0.21
+          },
+          {
             "officeId": "AN7938",
             "officeName": "Wellsco Realty Partners",
             "officeCity": "Newburyport",
@@ -10044,7 +10044,7 @@
             "volume": 990000,
             "isBentleys": false,
             "sidesPct": 0.09,
-            "volumePct": 0.1
+            "volumePct": 0.11
           },
           {
             "officeId": "NB5013",
@@ -10242,7 +10242,7 @@
             "volume": 330000,
             "isBentleys": false,
             "sidesPct": 0.09,
-            "volumePct": 0.03
+            "volumePct": 0.04
           },
           {
             "officeId": "AC1991",
@@ -11158,17 +11158,6 @@
             "volumePct": 0.05
           },
           {
-            "officeId": "NB1265",
-            "officeName": "Cheever Associates",
-            "officeCity": "Topsfield",
-            "displayName": "Cheever Associates — Topsfield",
-            "sides": 1,
-            "volume": 251725,
-            "isBentleys": false,
-            "sidesPct": 0.09,
-            "volumePct": 0.03
-          },
-          {
             "officeId": "NH0049",
             "officeName": "Keller Williams Realty Metropolitan",
             "officeCity": "Bedford",
@@ -11178,6 +11167,17 @@
             "isBentleys": false,
             "sidesPct": 0.09,
             "volumePct": 0.06
+          },
+          {
+            "officeId": "NB1265",
+            "officeName": "Cheever Associates",
+            "officeCity": "Topsfield",
+            "displayName": "Cheever Associates — Topsfield",
+            "sides": 1,
+            "volume": 251725,
+            "isBentleys": false,
+            "sidesPct": 0.09,
+            "volumePct": 0.03
           }
         ],
         "byVolume": [
@@ -11201,7 +11201,7 @@
             "volume": 77739799,
             "isBentleys": false,
             "sidesPct": 6.08,
-            "volumePct": 8.24
+            "volumePct": 8.25
           },
           {
             "officeId": "AN6888",
@@ -11248,17 +11248,6 @@
             "volumePct": 2.18
           },
           {
-            "officeId": "AN6886",
-            "officeName": "Keller Williams Realty Evolution",
-            "officeCity": "Topsfield",
-            "displayName": "Keller Williams Realty Evolution — Topsfield",
-            "sides": 24,
-            "volume": 19173300,
-            "isBentleys": false,
-            "sidesPct": 2.14,
-            "volumePct": 2.03
-          },
-          {
             "officeId": "AN6818",
             "officeName": "Compass",
             "officeCity": "Marblehead",
@@ -11268,6 +11257,17 @@
             "isBentleys": false,
             "sidesPct": 1.25,
             "volumePct": 2
+          },
+          {
+            "officeId": "AN6886",
+            "officeName": "Keller Williams Realty Evolution",
+            "officeCity": "Topsfield",
+            "displayName": "Keller Williams Realty Evolution — Topsfield",
+            "sides": 23,
+            "volume": 18608300,
+            "isBentleys": false,
+            "sidesPct": 2.06,
+            "volumePct": 1.97
           },
           {
             "officeId": "AC0342",
@@ -11318,11 +11318,11 @@
             "officeName": "Lamacchia Realty, Inc.",
             "officeCity": "Amesbury",
             "displayName": "Lamacchia Realty, Inc. — Amesbury",
-            "sides": 22,
-            "volume": 14908499,
+            "sides": 23,
+            "volume": 15223399,
             "isBentleys": false,
-            "sidesPct": 1.97,
-            "volumePct": 1.58
+            "sidesPct": 2.06,
+            "volumePct": 1.62
           },
           {
             "officeId": "AN6191",
@@ -11553,7 +11553,7 @@
             "volume": 5609500,
             "isBentleys": false,
             "sidesPct": 0.71,
-            "volumePct": 0.59
+            "volumePct": 0.6
           },
           {
             "officeId": "AN7874",
@@ -11787,6 +11787,17 @@
             "volumePct": 0.31
           },
           {
+            "officeId": "AN5825",
+            "officeName": "Lamacchia Realty, Inc.",
+            "officeCity": "Chelmsford",
+            "displayName": "Lamacchia Realty, Inc. — Chelmsford",
+            "sides": 4,
+            "volume": 2830000,
+            "isBentleys": false,
+            "sidesPct": 0.36,
+            "volumePct": 0.3
+          },
+          {
             "officeId": "AN4281",
             "officeName": "Cameron Prestige, LLC",
             "officeCity": "Wakefield",
@@ -11820,17 +11831,6 @@
             "volumePct": 0.29
           },
           {
-            "officeId": "AN5825",
-            "officeName": "Lamacchia Realty, Inc.",
-            "officeCity": "Chelmsford",
-            "displayName": "Lamacchia Realty, Inc. — Chelmsford",
-            "sides": 3,
-            "volume": 2700000,
-            "isBentleys": false,
-            "sidesPct": 0.27,
-            "volumePct": 0.29
-          },
-          {
             "officeId": "AN4733",
             "officeName": "Engel & Volkers By the Sea",
             "officeCity": "Beverly",
@@ -11861,7 +11861,7 @@
             "volume": 2498400,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.26
+            "volumePct": 0.27
           },
           {
             "officeId": "BB4571",
@@ -11941,17 +11941,6 @@
             "volumePct": 0.24
           },
           {
-            "officeId": "AN6215",
-            "officeName": "Coldwell Banker Realty - Leominster",
-            "officeCity": "Leominster",
-            "displayName": "Coldwell Banker Realty - Leominster — Leominster",
-            "sides": 2,
-            "volume": 2260000,
-            "isBentleys": false,
-            "sidesPct": 0.18,
-            "volumePct": 0.24
-          },
-          {
             "officeId": "AN1202",
             "officeName": "LAER Realty Partners",
             "officeCity": "Danvers",
@@ -12015,6 +12004,17 @@
             "volume": 2002900,
             "isBentleys": false,
             "sidesPct": 0.27,
+            "volumePct": 0.21
+          },
+          {
+            "officeId": "AN6215",
+            "officeName": "Coldwell Banker Realty - Leominster",
+            "officeCity": "Leominster",
+            "displayName": "Coldwell Banker Realty - Leominster — Leominster",
+            "sides": 1,
+            "volume": 2000000,
+            "isBentleys": false,
+            "sidesPct": 0.09,
             "volumePct": 0.21
           },
           {
@@ -12158,7 +12158,7 @@
             "volume": 1650000,
             "isBentleys": false,
             "sidesPct": 0.18,
-            "volumePct": 0.17
+            "volumePct": 0.18
           },
           {
             "officeId": "AN6167",
@@ -12576,7 +12576,7 @@
             "volume": 990000,
             "isBentleys": false,
             "sidesPct": 0.09,
-            "volumePct": 0.1
+            "volumePct": 0.11
           },
           {
             "officeId": "AC0794",
@@ -13654,7 +13654,7 @@
             "volume": 330000,
             "isBentleys": false,
             "sidesPct": 0.09,
-            "volumePct": 0.03
+            "volumePct": 0.04
           },
           {
             "officeId": "NB1571",
@@ -14563,8 +14563,8 @@
         ]
       },
       "greaterNewburyport": {
-        "totalSides": 750,
-        "totalVolume": 640595286.31,
+        "totalSides": 751,
+        "totalVolume": 640780186.31,
         "firmCount": 97,
         "bySides": [
           {
@@ -14575,7 +14575,7 @@
             "volume": 100410500,
             "officeCount": 1,
             "isBentleys": true,
-            "sidesPct": 13.47,
+            "sidesPct": 13.45,
             "volumePct": 15.67,
             "share": 15.67
           },
@@ -14587,7 +14587,7 @@
             "volume": 76388499,
             "officeCount": 10,
             "isBentleys": false,
-            "sidesPct": 12,
+            "sidesPct": 11.98,
             "volumePct": 11.92,
             "share": 11.92
           },
@@ -14595,13 +14595,13 @@
             "firmName": "Lamacchia Realty",
             "displayName": "Lamacchia Realty",
             "name": "Lamacchia Realty",
-            "sides": 76,
-            "volume": 58047349,
+            "sides": 78,
+            "volume": 58492249,
             "officeCount": 6,
             "isBentleys": false,
-            "sidesPct": 10.13,
-            "volumePct": 9.06,
-            "share": 9.06
+            "sidesPct": 10.39,
+            "volumePct": 9.13,
+            "share": 9.13
           },
           {
             "firmName": "Gibson Sotheby's Int'l Realty",
@@ -14611,7 +14611,7 @@
             "volume": 70736299,
             "officeCount": 4,
             "isBentleys": false,
-            "sidesPct": 7.87,
+            "sidesPct": 7.86,
             "volumePct": 11.04,
             "share": 11.04
           },
@@ -14623,7 +14623,7 @@
             "volume": 52869552,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 6.8,
+            "sidesPct": 6.79,
             "volumePct": 8.25,
             "share": 8.25
           },
@@ -14631,13 +14631,13 @@
             "firmName": "Coldwell Banker",
             "displayName": "Coldwell Banker",
             "name": "Coldwell Banker",
-            "sides": 50,
-            "volume": 41738700,
+            "sides": 49,
+            "volume": 41478700,
             "officeCount": 17,
             "isBentleys": false,
-            "sidesPct": 6.67,
-            "volumePct": 6.52,
-            "share": 6.52
+            "sidesPct": 6.52,
+            "volumePct": 6.47,
+            "share": 6.47
           },
           {
             "firmName": "William Raveis",
@@ -14647,7 +14647,7 @@
             "volume": 28343300,
             "officeCount": 3,
             "isBentleys": false,
-            "sidesPct": 4.27,
+            "sidesPct": 4.26,
             "volumePct": 4.42,
             "share": 4.42
           },
@@ -14660,8 +14660,8 @@
             "officeCount": 6,
             "isBentleys": false,
             "sidesPct": 3.6,
-            "volumePct": 3.03,
-            "share": 3.03
+            "volumePct": 3.02,
+            "share": 3.02
           },
           {
             "firmName": "eXp Realty",
@@ -14671,7 +14671,7 @@
             "volume": 17080600,
             "officeCount": 3,
             "isBentleys": false,
-            "sidesPct": 3.07,
+            "sidesPct": 3.06,
             "volumePct": 2.67,
             "share": 2.67
           },
@@ -14731,7 +14731,7 @@
             "volume": 5373000,
             "officeCount": 6,
             "isBentleys": false,
-            "sidesPct": 1.47,
+            "sidesPct": 1.46,
             "volumePct": 0.84,
             "share": 0.84
           },
@@ -15741,7 +15741,7 @@
             "volume": 100410500,
             "officeCount": 1,
             "isBentleys": true,
-            "sidesPct": 13.47,
+            "sidesPct": 13.45,
             "volumePct": 15.67,
             "share": 15.67
           },
@@ -15753,7 +15753,7 @@
             "volume": 76388499,
             "officeCount": 10,
             "isBentleys": false,
-            "sidesPct": 12,
+            "sidesPct": 11.98,
             "volumePct": 11.92,
             "share": 11.92
           },
@@ -15765,7 +15765,7 @@
             "volume": 70736299,
             "officeCount": 4,
             "isBentleys": false,
-            "sidesPct": 7.87,
+            "sidesPct": 7.86,
             "volumePct": 11.04,
             "share": 11.04
           },
@@ -15773,13 +15773,13 @@
             "firmName": "Lamacchia Realty",
             "displayName": "Lamacchia Realty",
             "name": "Lamacchia Realty",
-            "sides": 76,
-            "volume": 58047349,
+            "sides": 78,
+            "volume": 58492249,
             "officeCount": 6,
             "isBentleys": false,
-            "sidesPct": 10.13,
-            "volumePct": 9.06,
-            "share": 9.06
+            "sidesPct": 10.39,
+            "volumePct": 9.13,
+            "share": 9.13
           },
           {
             "firmName": "Realty One Group Nest",
@@ -15789,7 +15789,7 @@
             "volume": 52869552,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 6.8,
+            "sidesPct": 6.79,
             "volumePct": 8.25,
             "share": 8.25
           },
@@ -15797,13 +15797,13 @@
             "firmName": "Coldwell Banker",
             "displayName": "Coldwell Banker",
             "name": "Coldwell Banker",
-            "sides": 50,
-            "volume": 41738700,
+            "sides": 49,
+            "volume": 41478700,
             "officeCount": 17,
             "isBentleys": false,
-            "sidesPct": 6.67,
-            "volumePct": 6.52,
-            "share": 6.52
+            "sidesPct": 6.52,
+            "volumePct": 6.47,
+            "share": 6.47
           },
           {
             "firmName": "William Raveis",
@@ -15813,7 +15813,7 @@
             "volume": 28343300,
             "officeCount": 3,
             "isBentleys": false,
-            "sidesPct": 4.27,
+            "sidesPct": 4.26,
             "volumePct": 4.42,
             "share": 4.42
           },
@@ -15838,8 +15838,8 @@
             "officeCount": 6,
             "isBentleys": false,
             "sidesPct": 3.6,
-            "volumePct": 3.03,
-            "share": 3.03
+            "volumePct": 3.02,
+            "share": 3.02
           },
           {
             "firmName": "eXp Realty",
@@ -15849,7 +15849,7 @@
             "volume": 17080600,
             "officeCount": 3,
             "isBentleys": false,
-            "sidesPct": 3.07,
+            "sidesPct": 3.06,
             "volumePct": 2.67,
             "share": 2.67
           },
@@ -15933,7 +15933,7 @@
             "volume": 5373000,
             "officeCount": 6,
             "isBentleys": false,
-            "sidesPct": 1.47,
+            "sidesPct": 1.46,
             "volumePct": 0.84,
             "share": 0.84
           },
@@ -16900,21 +16900,21 @@
         ]
       },
       "beyond": {
-        "totalSides": 369,
-        "totalVolume": 302394701.77,
+        "totalSides": 368,
+        "totalVolume": 301829701.77,
         "firmCount": 70,
         "bySides": [
           {
             "firmName": "Keller Williams",
             "displayName": "Keller Williams",
             "name": "Keller Williams",
-            "sides": 58,
-            "volume": 44849050,
+            "sides": 57,
+            "volume": 44284050,
             "officeCount": 8,
             "isBentleys": false,
-            "sidesPct": 15.72,
-            "volumePct": 14.83,
-            "share": 14.83
+            "sidesPct": 15.49,
+            "volumePct": 14.67,
+            "share": 14.67
           },
           {
             "firmName": "Coldwell Banker",
@@ -16924,9 +16924,9 @@
             "volume": 28073676.77,
             "officeCount": 11,
             "isBentleys": false,
-            "sidesPct": 9.76,
-            "volumePct": 9.28,
-            "share": 9.28
+            "sidesPct": 9.78,
+            "volumePct": 9.3,
+            "share": 9.3
           },
           {
             "firmName": "J. Barrett & Company",
@@ -16936,9 +16936,9 @@
             "volume": 27669910,
             "officeCount": 4,
             "isBentleys": false,
-            "sidesPct": 7.32,
-            "volumePct": 9.15,
-            "share": 9.15
+            "sidesPct": 7.34,
+            "volumePct": 9.17,
+            "share": 9.17
           },
           {
             "firmName": "Gibson Sotheby's Int'l Realty",
@@ -16948,9 +16948,9 @@
             "volume": 19928400,
             "officeCount": 5,
             "isBentleys": false,
-            "sidesPct": 6.23,
-            "volumePct": 6.59,
-            "share": 6.59
+            "sidesPct": 6.25,
+            "volumePct": 6.6,
+            "share": 6.6
           },
           {
             "firmName": "Compass",
@@ -16960,9 +16960,9 @@
             "volume": 24594900,
             "officeCount": 4,
             "isBentleys": false,
-            "sidesPct": 5.42,
-            "volumePct": 8.13,
-            "share": 8.13
+            "sidesPct": 5.43,
+            "volumePct": 8.15,
+            "share": 8.15
           },
           {
             "firmName": "Churchill Properties",
@@ -16972,9 +16972,9 @@
             "volume": 12481500,
             "officeCount": 4,
             "isBentleys": false,
-            "sidesPct": 3.79,
-            "volumePct": 4.13,
-            "share": 4.13
+            "sidesPct": 3.8,
+            "volumePct": 4.14,
+            "share": 4.14
           },
           {
             "firmName": "eXp Realty",
@@ -16984,9 +16984,9 @@
             "volume": 11221000,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 3.79,
-            "volumePct": 3.71,
-            "share": 3.71
+            "sidesPct": 3.8,
+            "volumePct": 3.72,
+            "share": 3.72
           },
           {
             "firmName": "Lamacchia Realty",
@@ -16996,9 +16996,9 @@
             "volume": 7663541,
             "officeCount": 5,
             "isBentleys": false,
-            "sidesPct": 3.25,
-            "volumePct": 2.53,
-            "share": 2.53
+            "sidesPct": 3.26,
+            "volumePct": 2.54,
+            "share": 2.54
           },
           {
             "firmName": "RE/MAX (other offices)",
@@ -17008,7 +17008,7 @@
             "volume": 7612000,
             "officeCount": 7,
             "isBentleys": false,
-            "sidesPct": 2.98,
+            "sidesPct": 2.99,
             "volumePct": 2.52,
             "share": 2.52
           },
@@ -17020,9 +17020,9 @@
             "volume": 9048000,
             "officeCount": 5,
             "isBentleys": false,
-            "sidesPct": 2.71,
-            "volumePct": 2.99,
-            "share": 2.99
+            "sidesPct": 2.72,
+            "volumePct": 3,
+            "share": 3
           },
           {
             "firmName": "Realty One Group Nest",
@@ -17032,7 +17032,7 @@
             "volume": 8244500,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 2.71,
+            "sidesPct": 2.72,
             "volumePct": 2.73,
             "share": 2.73
           },
@@ -17045,8 +17045,8 @@
             "officeCount": 3,
             "isBentleys": false,
             "sidesPct": 2.17,
-            "volumePct": 3.39,
-            "share": 3.39
+            "volumePct": 3.4,
+            "share": 3.4
           },
           {
             "firmName": "Windhill Realty, LLC",
@@ -17081,8 +17081,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 1.9,
-            "volumePct": 2.26,
-            "share": 2.26
+            "volumePct": 2.27,
+            "share": 2.27
           },
           {
             "firmName": "Century 21",
@@ -17117,8 +17117,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 1.36,
-            "volumePct": 1.31,
-            "share": 1.31
+            "volumePct": 1.32,
+            "share": 1.32
           },
           {
             "firmName": "Today Real Estate, Inc.",
@@ -17140,7 +17140,7 @@
             "volume": 3234500,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.07,
             "share": 1.07
           },
@@ -17152,7 +17152,7 @@
             "volume": 3087500,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.02,
             "share": 1.02
           },
@@ -17164,7 +17164,7 @@
             "volume": 2125000,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.7,
             "share": 0.7
           },
@@ -17176,7 +17176,7 @@
             "volume": 2617500,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.87,
             "share": 0.87
           },
@@ -17188,7 +17188,7 @@
             "volume": 2638900,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.87,
             "share": 0.87
           },
@@ -17200,7 +17200,7 @@
             "volume": 2140000,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.71,
             "share": 0.71
           },
@@ -17212,7 +17212,7 @@
             "volume": 2498400,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.83,
             "share": 0.83
           },
@@ -17224,7 +17224,7 @@
             "volume": 1629900,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.54,
             "share": 0.54
           },
@@ -17236,9 +17236,9 @@
             "volume": 2010000,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 0.81,
-            "volumePct": 0.66,
-            "share": 0.66
+            "sidesPct": 0.82,
+            "volumePct": 0.67,
+            "share": 0.67
           },
           {
             "firmName": "MP Realty Group",
@@ -17248,7 +17248,7 @@
             "volume": 941000,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.31,
             "share": 0.31
           },
@@ -17657,8 +17657,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.23,
-            "share": 0.23
+            "volumePct": 0.24,
+            "share": 0.24
           },
           {
             "firmName": "LA Realty and Property Consulting, LLC",
@@ -17717,8 +17717,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.23,
-            "share": 0.23
+            "volumePct": 0.24,
+            "share": 0.24
           },
           {
             "firmName": "Brad Hutchinson Real Estate",
@@ -17750,13 +17750,13 @@
             "firmName": "Keller Williams",
             "displayName": "Keller Williams",
             "name": "Keller Williams",
-            "sides": 58,
-            "volume": 44849050,
+            "sides": 57,
+            "volume": 44284050,
             "officeCount": 8,
             "isBentleys": false,
-            "sidesPct": 15.72,
-            "volumePct": 14.83,
-            "share": 14.83
+            "sidesPct": 15.49,
+            "volumePct": 14.67,
+            "share": 14.67
           },
           {
             "firmName": "Coldwell Banker",
@@ -17766,9 +17766,9 @@
             "volume": 28073676.77,
             "officeCount": 11,
             "isBentleys": false,
-            "sidesPct": 9.76,
-            "volumePct": 9.28,
-            "share": 9.28
+            "sidesPct": 9.78,
+            "volumePct": 9.3,
+            "share": 9.3
           },
           {
             "firmName": "J. Barrett & Company",
@@ -17778,9 +17778,9 @@
             "volume": 27669910,
             "officeCount": 4,
             "isBentleys": false,
-            "sidesPct": 7.32,
-            "volumePct": 9.15,
-            "share": 9.15
+            "sidesPct": 7.34,
+            "volumePct": 9.17,
+            "share": 9.17
           },
           {
             "firmName": "Compass",
@@ -17790,9 +17790,9 @@
             "volume": 24594900,
             "officeCount": 4,
             "isBentleys": false,
-            "sidesPct": 5.42,
-            "volumePct": 8.13,
-            "share": 8.13
+            "sidesPct": 5.43,
+            "volumePct": 8.15,
+            "share": 8.15
           },
           {
             "firmName": "Gibson Sotheby's Int'l Realty",
@@ -17802,9 +17802,9 @@
             "volume": 19928400,
             "officeCount": 5,
             "isBentleys": false,
-            "sidesPct": 6.23,
-            "volumePct": 6.59,
-            "share": 6.59
+            "sidesPct": 6.25,
+            "volumePct": 6.6,
+            "share": 6.6
           },
           {
             "firmName": "Churchill Properties",
@@ -17814,9 +17814,9 @@
             "volume": 12481500,
             "officeCount": 4,
             "isBentleys": false,
-            "sidesPct": 3.79,
-            "volumePct": 4.13,
-            "share": 4.13
+            "sidesPct": 3.8,
+            "volumePct": 4.14,
+            "share": 4.14
           },
           {
             "firmName": "eXp Realty",
@@ -17826,9 +17826,9 @@
             "volume": 11221000,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 3.79,
-            "volumePct": 3.71,
-            "share": 3.71
+            "sidesPct": 3.8,
+            "volumePct": 3.72,
+            "share": 3.72
           },
           {
             "firmName": "Engel & Volkers",
@@ -17839,8 +17839,8 @@
             "officeCount": 3,
             "isBentleys": false,
             "sidesPct": 2.17,
-            "volumePct": 3.39,
-            "share": 3.39
+            "volumePct": 3.4,
+            "share": 3.4
           },
           {
             "firmName": "William Raveis",
@@ -17850,9 +17850,9 @@
             "volume": 9048000,
             "officeCount": 5,
             "isBentleys": false,
-            "sidesPct": 2.71,
-            "volumePct": 2.99,
-            "share": 2.99
+            "sidesPct": 2.72,
+            "volumePct": 3,
+            "share": 3
           },
           {
             "firmName": "Realty One Group Nest",
@@ -17862,7 +17862,7 @@
             "volume": 8244500,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 2.71,
+            "sidesPct": 2.72,
             "volumePct": 2.73,
             "share": 2.73
           },
@@ -17874,9 +17874,9 @@
             "volume": 7663541,
             "officeCount": 5,
             "isBentleys": false,
-            "sidesPct": 3.25,
-            "volumePct": 2.53,
-            "share": 2.53
+            "sidesPct": 3.26,
+            "volumePct": 2.54,
+            "share": 2.54
           },
           {
             "firmName": "RE/MAX (other offices)",
@@ -17886,7 +17886,7 @@
             "volume": 7612000,
             "officeCount": 7,
             "isBentleys": false,
-            "sidesPct": 2.98,
+            "sidesPct": 2.99,
             "volumePct": 2.52,
             "share": 2.52
           },
@@ -17899,8 +17899,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 1.9,
-            "volumePct": 2.26,
-            "share": 2.26
+            "volumePct": 2.27,
+            "share": 2.27
           },
           {
             "firmName": "RE/MAX Bentley's",
@@ -17959,8 +17959,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 1.36,
-            "volumePct": 1.31,
-            "share": 1.31
+            "volumePct": 1.32,
+            "share": 1.32
           },
           {
             "firmName": "Lyv Realty",
@@ -17970,7 +17970,7 @@
             "volume": 3234500,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.07,
             "share": 1.07
           },
@@ -17982,7 +17982,7 @@
             "volume": 3087500,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 1.02,
             "share": 1.02
           },
@@ -18006,7 +18006,7 @@
             "volume": 2638900,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.87,
             "share": 0.87
           },
@@ -18018,7 +18018,7 @@
             "volume": 2617500,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.87,
             "share": 0.87
           },
@@ -18030,7 +18030,7 @@
             "volume": 2498400,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.83,
             "share": 0.83
           },
@@ -18042,7 +18042,7 @@
             "volume": 2140000,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.71,
             "share": 0.71
           },
@@ -18054,7 +18054,7 @@
             "volume": 2125000,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 1.08,
+            "sidesPct": 1.09,
             "volumePct": 0.7,
             "share": 0.7
           },
@@ -18066,9 +18066,9 @@
             "volume": 2010000,
             "officeCount": 2,
             "isBentleys": false,
-            "sidesPct": 0.81,
-            "volumePct": 0.66,
-            "share": 0.66
+            "sidesPct": 0.82,
+            "volumePct": 0.67,
+            "share": 0.67
           },
           {
             "firmName": "Maher Realty Group LLC",
@@ -18090,7 +18090,7 @@
             "volume": 1629900,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.54,
             "share": 0.54
           },
@@ -18198,7 +18198,7 @@
             "volume": 941000,
             "officeCount": 1,
             "isBentleys": false,
-            "sidesPct": 0.81,
+            "sidesPct": 0.82,
             "volumePct": 0.31,
             "share": 0.31
           },
@@ -18367,8 +18367,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.23,
-            "share": 0.23
+            "volumePct": 0.24,
+            "share": 0.24
           },
           {
             "firmName": "Jill & Co. Realty Group",
@@ -18379,8 +18379,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.23,
-            "share": 0.23
+            "volumePct": 0.24,
+            "share": 0.24
           },
           {
             "firmName": "Return Realty Group, Inc.",
@@ -18590,20 +18590,20 @@
       },
       "territory": {
         "totalSides": 1119,
-        "totalVolume": 942989988.0799999,
+        "totalVolume": 942609888.0799999,
         "firmCount": 130,
         "bySides": [
           {
             "firmName": "Keller Williams",
             "displayName": "Keller Williams",
             "name": "Keller Williams",
-            "sides": 148,
-            "volume": 121237549,
+            "sides": 147,
+            "volume": 120672549,
             "officeCount": 13,
             "isBentleys": false,
-            "sidesPct": 13.23,
-            "volumePct": 12.86,
-            "share": 12.86
+            "sidesPct": 13.14,
+            "volumePct": 12.8,
+            "share": 12.8
           },
           {
             "firmName": "RE/MAX Bentley's",
@@ -18621,25 +18621,25 @@
             "firmName": "Lamacchia Realty",
             "displayName": "Lamacchia Realty",
             "name": "Lamacchia Realty",
-            "sides": 88,
-            "volume": 65710890,
+            "sides": 90,
+            "volume": 66155790,
             "officeCount": 7,
             "isBentleys": false,
-            "sidesPct": 7.86,
-            "volumePct": 6.97,
-            "share": 6.97
+            "sidesPct": 8.04,
+            "volumePct": 7.02,
+            "share": 7.02
           },
           {
             "firmName": "Coldwell Banker",
             "displayName": "Coldwell Banker",
             "name": "Coldwell Banker",
-            "sides": 86,
-            "volume": 69812376.77000001,
+            "sides": 85,
+            "volume": 69552376.77000001,
             "officeCount": 19,
             "isBentleys": false,
-            "sidesPct": 7.69,
-            "volumePct": 7.4,
-            "share": 7.4
+            "sidesPct": 7.6,
+            "volumePct": 7.38,
+            "share": 7.38
           },
           {
             "firmName": "Gibson Sotheby's Int'l Realty",
@@ -18650,8 +18650,8 @@
             "officeCount": 7,
             "isBentleys": false,
             "sidesPct": 7.33,
-            "volumePct": 9.61,
-            "share": 9.61
+            "volumePct": 9.62,
+            "share": 9.62
           },
           {
             "firmName": "Realty One Group Nest",
@@ -18722,8 +18722,8 @@
             "officeCount": 4,
             "isBentleys": false,
             "sidesPct": 3.31,
-            "volumePct": 3.62,
-            "share": 3.62
+            "volumePct": 3.63,
+            "share": 3.63
           },
           {
             "firmName": "RE/MAX (other offices)",
@@ -19058,8 +19058,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.26,
-            "share": 0.26
+            "volumePct": 0.27,
+            "share": 0.27
           },
           {
             "firmName": "MP Realty Group",
@@ -19490,8 +19490,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 0.09,
-            "volumePct": 0.03,
-            "share": 0.03
+            "volumePct": 0.04,
+            "share": 0.04
           },
           {
             "firmName": "Atlantic Coast Homes,Inc",
@@ -20159,13 +20159,13 @@
             "firmName": "Keller Williams",
             "displayName": "Keller Williams",
             "name": "Keller Williams",
-            "sides": 148,
-            "volume": 121237549,
+            "sides": 147,
+            "volume": 120672549,
             "officeCount": 13,
             "isBentleys": false,
-            "sidesPct": 13.23,
-            "volumePct": 12.86,
-            "share": 12.86
+            "sidesPct": 13.14,
+            "volumePct": 12.8,
+            "share": 12.8
           },
           {
             "firmName": "RE/MAX Bentley's",
@@ -20188,32 +20188,32 @@
             "officeCount": 7,
             "isBentleys": false,
             "sidesPct": 7.33,
-            "volumePct": 9.61,
-            "share": 9.61
+            "volumePct": 9.62,
+            "share": 9.62
           },
           {
             "firmName": "Coldwell Banker",
             "displayName": "Coldwell Banker",
             "name": "Coldwell Banker",
-            "sides": 86,
-            "volume": 69812376.77000001,
+            "sides": 85,
+            "volume": 69552376.77000001,
             "officeCount": 19,
             "isBentleys": false,
-            "sidesPct": 7.69,
-            "volumePct": 7.4,
-            "share": 7.4
+            "sidesPct": 7.6,
+            "volumePct": 7.38,
+            "share": 7.38
           },
           {
             "firmName": "Lamacchia Realty",
             "displayName": "Lamacchia Realty",
             "name": "Lamacchia Realty",
-            "sides": 88,
-            "volume": 65710890,
+            "sides": 90,
+            "volume": 66155790,
             "officeCount": 7,
             "isBentleys": false,
-            "sidesPct": 7.86,
-            "volumePct": 6.97,
-            "share": 6.97
+            "sidesPct": 8.04,
+            "volumePct": 7.02,
+            "share": 7.02
           },
           {
             "firmName": "Realty One Group Nest",
@@ -20260,8 +20260,8 @@
             "officeCount": 4,
             "isBentleys": false,
             "sidesPct": 3.31,
-            "volumePct": 3.62,
-            "share": 3.62
+            "volumePct": 3.63,
+            "share": 3.63
           },
           {
             "firmName": "Churchill Properties",
@@ -20596,8 +20596,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 0.27,
-            "volumePct": 0.26,
-            "share": 0.26
+            "volumePct": 0.27,
+            "share": 0.27
           },
           {
             "firmName": "Carey & Giampa REALTORS®",
@@ -21640,8 +21640,8 @@
             "officeCount": 1,
             "isBentleys": false,
             "sidesPct": 0.09,
-            "volumePct": 0.03,
-            "share": 0.03
+            "volumePct": 0.04,
+            "share": 0.04
           },
           {
             "firmName": "Innovative Real Estate Solutions LLC",
