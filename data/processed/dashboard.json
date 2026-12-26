@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated": "2026-12-25T14:35:34.734Z",
+    "generated": "2026-12-26T14:03:42.364Z",
     "source": "MLSPIN",
     "currentYear": 2026,
     "priorYear": 2025,
-    "closed_records": 119590,
-    "active_records": 10650
+    "closed_records": 119601,
+    "active_records": 10613
   },
   "regional": {
     "ma": {
@@ -17,14 +17,14 @@
           "units": 38873
         },
         "2026": {
-          "price": 868053,
+          "price": 868057,
           "sqft": 398,
           "dom": 39,
-          "units": 37749
+          "units": 37756
         },
-        "supply": 1.79,
-        "active": 5622,
-        "trailing12": 37749
+        "supply": 1.78,
+        "active": 5605,
+        "trailing12": 37756
       },
       "condo": {
         "2025": {
@@ -34,14 +34,14 @@
           "units": 16736
         },
         "2026": {
-          "price": 738618,
+          "price": 738577,
           "sqft": 550,
           "dom": 46,
-          "units": 16218
+          "units": 16220
         },
-        "supply": 2.62,
-        "active": 3537,
-        "trailing12": 16218
+        "supply": 2.61,
+        "active": 3526,
+        "trailing12": 16220
       },
       "mf": {
         "2025": {
@@ -51,13 +51,13 @@
           "units": 5513
         },
         "2026": {
-          "price": 899047,
+          "price": 898879,
           "sqft": 393,
           "dom": 41,
           "units": 5316
         },
-        "supply": 3.37,
-        "active": 1491,
+        "supply": 3.35,
+        "active": 1482,
         "trailing12": 5316
       }
     },
@@ -70,14 +70,14 @@
           "units": 813
         },
         "2026": {
-          "price": 1289650,
-          "sqft": 587,
+          "price": 1288995,
+          "sqft": 586,
           "dom": 40,
-          "units": 807
+          "units": 808
         },
         "supply": 2.11,
         "active": 142,
-        "trailing12": 807
+        "trailing12": 808
       },
       "condo": {
         "2025": {
@@ -92,8 +92,8 @@
           "dom": 51,
           "units": 3317
         },
-        "supply": 3.51,
-        "active": 969,
+        "supply": 3.48,
+        "active": 961,
         "trailing12": 3317
       },
       "mf": {
@@ -104,14 +104,14 @@
           "units": 595
         },
         "2026": {
-          "price": 1417402,
+          "price": 1418479,
           "sqft": 409,
           "dom": 50,
-          "units": 551
+          "units": 550
         },
-        "supply": 5.01,
-        "active": 230,
-        "trailing12": 551
+        "supply": 4.97,
+        "active": 228,
+        "trailing12": 550
       }
     },
     "essex": {
@@ -123,14 +123,14 @@
           "units": 4369
         },
         "2026": {
-          "price": 913974,
+          "price": 913875,
           "sqft": 422,
-          "dom": 35,
-          "units": 4215
+          "dom": 34,
+          "units": 4216
         },
         "supply": 1.45,
         "active": 511,
-        "trailing12": 4215
+        "trailing12": 4216
       },
       "condo": {
         "2025": {
@@ -146,7 +146,7 @@
           "units": 1971
         },
         "supply": 1.97,
-        "active": 323,
+        "active": 324,
         "trailing12": 1971
       },
       "mf": {
@@ -380,7 +380,7 @@
       "sqft": 405,
       "dom": 35,
       "units": 277,
-      "activeListings": 34
+      "activeListings": 35
     }
   },
   "neighborhoods": {
@@ -562,25 +562,25 @@
     "medianIncome": 104800,
     "markets": {
       "ma": {
-        "price": 868053,
+        "price": 868057,
         "down": 173611,
         "monthly": 4389,
         "monthlyAll": 5547,
-        "income": 237718
+        "income": 237719
       },
       "boston": {
-        "price": 1289650,
-        "down": 257930,
-        "monthly": 6521,
-        "monthlyAll": 8241,
-        "income": 353173
+        "price": 1288995,
+        "down": 257799,
+        "monthly": 6518,
+        "monthlyAll": 8237,
+        "income": 352994
       },
       "essex": {
-        "price": 913974,
-        "down": 182795,
-        "monthly": 4622,
+        "price": 913875,
+        "down": 182775,
+        "monthly": 4621,
         "monthlyAll": 5840,
-        "income": 250294
+        "income": 250266
       },
       "nbpt": {
         "price": 1362393,
@@ -593,7 +593,7 @@
   },
   "marketShare": {
     "window": "12 months trailing",
-    "generated": "2026-12-25T14:35:34.734Z",
+    "generated": "2026-12-26T14:03:42.363Z",
     "coreTowns": [
       "Newburyport",
       "West Newbury",
